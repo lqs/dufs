@@ -50,7 +50,7 @@ smart-default = "0.7"
 rustls-pki-types = "1.2"
 hyper-util = { version = "0.1", features = ["server-auto", "tokio"] }
 http-body-util = "0.1"
-bytes = "1.5"
+bytes = "1.11"
 pin-project-lite = "0.2"
 sha2 = "0.10.8"
 
